@@ -31,10 +31,12 @@ TrajectoryPoint trajectory[] = {
     {-1.00 + 0.3 * I, 0.25, 100}};
 
 unsigned int mandelbrot(complex double c, unsigned int max_iter)
+// on appelle a chaque i et j, donc beaucoup 
 {
     complex double z = 0.0 + 0.0 * I;
     unsigned int iter = 0;
 
+    // cabs représente le module du nombre complexe
     while (cabs(z) <= 2.0 && iter < max_iter)
     {
         z = z * z + c;
@@ -45,6 +47,7 @@ unsigned int mandelbrot(complex double c, unsigned int max_iter)
 }
 
 unsigned int *fillMandelbrot(unsigned int width, unsigned int height, double x_min, double x_max, double y_min, double y_max, unsigned int max_iter)
+// A chaque itération de la boucle 
 {
 
     // Allocate memory for the Mandelbrot set array

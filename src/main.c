@@ -61,6 +61,7 @@ int main(int argc, char *argv[])
             double yMin = cimag(center) - delta / 2;
             double yMax = cimag(center) + delta / 2;
 
+            
             // Compute mandelbrot
             unsigned int *mandelbrot_set = fillMandelbrot(DISPLAY_H, DISPLAY_W, xMin, xMax, yMin, yMax, MAX_ITER);
 
